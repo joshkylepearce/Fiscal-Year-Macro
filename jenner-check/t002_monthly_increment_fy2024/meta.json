@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_monthly_increment_fy2024",
+  "source_file": "Fiscal Year Macro.sas",
+  "source_blob_sha": "0145115159e52621b3da638ec7c281a7a5539db2",
+  "source_commit": "d12b2e287ce09bb938c8e43d6199435f9fd2837c",
+  "notes": "Example 1 from the source file: the %monthly_increment macro generates 37 months of fictitious taxable income via a %do loop and RAND('normal'), then %fiscal_year(2024) filters it to the U.S. FY2024 window. Added call streaminit(20240101) to make the random taxable_income values reproducible across runs (the original script relies on the default unseeded stream); no logic was otherwise changed."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_tax_owed_fy2023",
+  "source_file": "Fiscal Year Macro.sas",
+  "source_blob_sha": "0145115159e52621b3da638ec7c281a7a5539db2",
+  "source_commit": "d12b2e287ce09bb938c8e43d6199435f9fd2837c",
+  "notes": "Example 2 from the source file: %fiscal_year(2023) filters the generated taxable_income_data to U.S. FY2023, then the PROC SQL step sums taxable income and computes tax owed at 37%. Same streaminit(20240101) seeding as t002 for reproducibility; PROC SQL logic and the 0.37 rate are untouched from the source."
+}
