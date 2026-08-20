@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_fiscal_year_quote_handling",
+  "source_file": "Fiscal Year Macro.sas",
+  "source_blob_sha": "0145115159e52621b3da638ec7c281a7a5539db2",
+  "source_commit": "d12b2e287ce09bb938c8e43d6199435f9fd2837c",
+  "notes": "The %fiscal_year macro verbatim, called three times to exercise the documented quote-handling behavior (unquoted, double-quoted, single-quoted fiscal_year input all resolve to the same date range) as described in the header comment. Adds a small PROC PRINT of a literal check row to produce visible listing output."
+}

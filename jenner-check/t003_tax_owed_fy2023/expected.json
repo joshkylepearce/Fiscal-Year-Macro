@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-20T11:15:00Z",
+  "_captured_run_id": "r_a78cacfa5f7446208292e7da5b94d309",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote taxable_income_data (37 rows, 2 columns).",
+    "NOTE: Wrote annual_income_2023 (12 rows, 2 columns).",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
